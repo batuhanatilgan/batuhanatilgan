@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://batuhanatilgan.com">
+  <a href="https://batuhanatilgan.com/?k=github">
     <img src="https://batuhanatilgan.com/og-2.png" alt="Batuhan Atılgan — AI Project Development Engineer" width="100%" />
   </a>
 </p>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://batuhanatilgan.com"><img src="https://img.shields.io/badge/Website-batuhanatilgan.com-f0a640?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://batuhanatilgan.com/?k=github"><img src="https://img.shields.io/badge/Website-batuhanatilgan.com-f0a640?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/batuhan-atilgan"><img src="https://img.shields.io/badge/LinkedIn-batuhan--atilgan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:batuhanatilgan54@gmail.com"><img src="https://img.shields.io/badge/Email-batuhanatilgan54@gmail.com-e5703a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -27,7 +27,7 @@ I build AI-powered visual quality control systems for manufacturers, taking each
 - **Data & models** – collecting and labeling image data, training object detection, classification and anomaly detection models (YOLO, PyTorch)
 - **Software & integration** – operator interfaces and backends, PLC integration and on-site commissioning on NVIDIA Jetson
 
-### 🌐 Latest: [batuhanatilgan.com](https://batuhanatilgan.com)
+### 🌐 Latest: [batuhanatilgan.com](https://batuhanatilgan.com/?k=github)
 
 My personal site (Turkish & English), self-hosted on my own Ubuntu server with **Astro**, **Docker** and **Caddy**, automatic HTTPS and privacy-friendly, cookieless analytics.
 
@@ -80,7 +80,7 @@ My personal site (Turkish & English), self-hosted on my own Ubuntu server with *
 | **AI Image Enhancer** | Improves low-quality security/IP camera footage: denoising, CLAHE, sharpening and EDSR/FSRCNN super-resolution. | [Repo](https://github.com/batuhanatilgan/ai-image-enhancer) |
 | **Garajım** | Offline Android app (Kotlin, Room, Material 3) for tracking car maintenance, fuel, insurance and inspections. | [Repo](https://github.com/batuhanatilgan/Garajim) |
 
-More on **[batuhanatilgan.com](https://batuhanatilgan.com)**.
+More on **[batuhanatilgan.com](https://batuhanatilgan.com/?k=github)**.
 
 ---
 
