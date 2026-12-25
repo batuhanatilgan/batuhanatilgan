@@ -81,3 +81,14 @@ My personal site (Turkish & English), self-hosted on my own Ubuntu server with *
 | **Garajım** | Offline Android app (Kotlin, Room, Material 3) for tracking car maintenance, fuel, insurance and inspections. | [Repo](https://github.com/batuhanatilgan/Garajim) |
 
 More on **[batuhanatilgan.com](https://batuhanatilgan.com)**.
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=batuhanatilgan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=batuhanatilgan&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=batuhanatilgan&label=Profile%20views&color=f0a640&style=flat" alt="Profile views" />
+</p>
