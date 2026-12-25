@@ -30,3 +30,39 @@ I build AI-powered visual quality control systems for manufacturers, taking each
 ### 🌐 Latest: [batuhanatilgan.com](https://batuhanatilgan.com)
 
 My personal site (Turkish & English), self-hosted on my own Ubuntu server with **Astro**, **Docker** and **Caddy**, automatic HTTPS and privacy-friendly, cookieless analytics.
+
+---
+
+### 🛠️ Tech
+
+**AI & computer vision**<br />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/YOLO-111111?logo=yolo&logoColor=white" alt="YOLO" />
+<img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" alt="Pandas" />
+
+**Edge & industrial hardware**<br />
+<img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?logo=nvidia&logoColor=white" alt="NVIDIA Jetson" />
+<img src="https://img.shields.io/badge/Basler-1F3D7A" alt="Basler" />
+<img src="https://img.shields.io/badge/Hikrobot-E60012" alt="Hikrobot" />
+<img src="https://img.shields.io/badge/Intel%20RealSense-0071C5?logo=intel&logoColor=white" alt="Intel RealSense" />
+
+**Languages**<br />
+<img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white" alt="SQL" />
+
+**Backend, web & DevOps**<br />
+<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white" alt="Firebase" />
+<img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white" alt="Astro" />
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Caddy-1F88C0?logo=caddy&logoColor=white" alt="Caddy" />
+<img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
