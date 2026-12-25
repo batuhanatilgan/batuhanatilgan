@@ -66,3 +66,18 @@ My personal site (Turkish & English), self-hosted on my own Ubuntu server with *
 <img src="https://img.shields.io/badge/Caddy-1F88C0?logo=caddy&logoColor=white" alt="Caddy" />
 <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it does | Link |
+| :--- | :--- | :--- |
+| **Smart Fishing Assistant** | Suggests which fish can be caught where and when in Türkiye, based on location, weather and regulations. Researched dataset of 100 species and thousands of waters, 0–100 scoring engine, Flask + Firebase. | Moving to a new domain |
+| **AutoDrive Vision** | Driver-assistance simulation: lane detection (Canny + Hough) and vehicle/pedestrian detection with YOLOv8, lane-departure and collision warnings. | [Repo](https://github.com/batuhanatilgan/AutoDrive_Vision) |
+| **Traffic Sign Classification Service** | A trained CNN served as a REST API with FastAPI and Docker, built on an open-source FastAPI template. | [Repo](https://github.com/batuhanatilgan/traffic-sign-fastapi-service) |
+| **GTSRB Traffic Sign Classifier** | CNN that classifies 43 traffic sign types, with augmentation and reproducible Colab notebooks. | [Repo](https://github.com/batuhanatilgan/GTSRB-Traffic-Sign-Classifier) |
+| **AI Image Enhancer** | Improves low-quality security/IP camera footage: denoising, CLAHE, sharpening and EDSR/FSRCNN super-resolution. | [Repo](https://github.com/batuhanatilgan/ai-image-enhancer) |
+| **Garajım** | Offline Android app (Kotlin, Room, Material 3) for tracking car maintenance, fuel, insurance and inspections. | [Repo](https://github.com/batuhanatilgan/Garajim) |
+
+More on **[batuhanatilgan.com](https://batuhanatilgan.com)**.
